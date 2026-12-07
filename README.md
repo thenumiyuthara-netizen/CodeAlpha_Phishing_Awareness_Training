@@ -108,7 +108,7 @@ To keep the session interactive, an 11-question quiz was incorporated using **Sl
 
 ### 5. Project Files
 
-- `Phishing_Awareness_Training.pdf` - The complete training presentation slide deck.
+- `Phishing_Awareness_Training.pptx` - The complete training presentation slide deck.
 
 ---
 
